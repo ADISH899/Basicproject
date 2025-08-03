@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display:flex;
+    width:100vw;
+    justify-content:space-between;
+    align-items: center;
+    padding: 1rem;
+    font-weight:bold;
+
+}
+.nau ul{
+    list-style:none;
+    display:block;
+    margin: 8px 0;
+}
+.nau ul li{
+    text-decoration: none;
+    color:black;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    padding: 3rem;
+}
+.main{
+    display: flex;
+}
+html, body{
+    font-family: Arial, sans-serif;
+    background-color: blueviolet;
+    color: black;
+}
+.left,.right{
+    flex: 1;
+    display: flex;
+    align-items: end;
+}
+.left h1{
+    font-size: 6rem;
+}
+.right{
+    flex-direction: column;
+    justify-content: end;
+}
+.musk{
+    height: 500px;
+    margin-bottom: 64px;
+}
+.desc{
+    width: 500px;
+    font-size: 1.5rem;
+}
+.skills{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) url(https://plus.unsplash.com/premium_photo-1751107029838-c341391ea8b2?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    display: grid;
+    place-content: center;
+}
+.skills h2{
+    color: white;
+    text-align: center;
+}
+.skill-list{
+    display: flex;
+    list-style: none;
+    width: 500px;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.skill-list ul li{
+    text-decoration: none;
+    color: black;
+    padding: 10px 50px;
+    background-color: white;
+    border-radius: 1rem;
+    font-weight: bold;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Footer contact section */
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: right;
+}
+
+.footer-contact {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1rem;
+}
+
+.footer-contact h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #f0a500;
+}
+
+.footer-contact p {
+  margin: 0.5rem 0;
+}
+
+.footer-contact a {
+  color: #f0a500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
